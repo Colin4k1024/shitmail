@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "token": "user-3-user-tom",
+  "user": {
+    "id": 3,
+    "username": "tom",
+    "role": "user",
+    "status": "active"
+  }
+}
